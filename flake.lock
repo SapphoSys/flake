@@ -403,11 +403,11 @@
         "systems": "systems"
       },
       "locked": {
-        "lastModified": 1797085842,
-        "narHash": "sha256-xUxuiKxhBLD6m3G5U16rNjyWm0FUcq23cB2FYwXwhO0=",
+        "lastModified": 1797166764,
+        "narHash": "sha256-0aHsI/PYo6FYbxOTLnQo1D4IP6VexYAMXT8Jwk2AK3s=",
         "owner": "Infinidoge",
         "repo": "nix-minecraft",
-        "rev": "5c7979ce3338811a7ddbb502bac404da83d1db78",
+        "rev": "240e0ff4dbdd8f4ad07b24b1e48e6779fafb1aea",
         "type": "github"
       },
       "original": {
@@ -690,11 +690,11 @@
         "timeless-fonts-src": "timeless-fonts-src"
       },
       "locked": {
-        "lastModified": 1797125774,
-        "narHash": "sha256-w4Sq/pp1dzhfMuYhki9jGadOq2I5aQcYJWMIeGu8/Ug=",
+        "lastModified": 1797242241,
+        "narHash": "sha256-z93c6D8WJ8c1hr8Q/TQjv8OPBet2OElc6sqzPwI9Yh4=",
         "ref": "refs/heads/master",
-        "rev": "68d9ef866a2be4ae5030dc56f4adc90c7b87d516",
-        "revCount": 7244,
+        "rev": "79e4e4428e39f7994c190b36322f43eada6746d2",
+        "revCount": 7276,
         "type": "git",
         "url": "https://tangled.org/tangled.org/core"
       },
