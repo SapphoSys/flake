@@ -258,11 +258,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797895189,
-        "narHash": "sha256-2V/4Rjnoj03zHPd8u4Y1iREXmCli9cF/SktcbP6Ge4I=",
+        "lastModified": 1797947730,
+        "narHash": "sha256-k43TF/UcOVGea9bDjoanhevvhwjc2xe+JACCdN8cMys=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "85679df5b9599b65f9585b2cd0a763839bc3b5e5",
+        "rev": "2bceff1495c3d01fd16f646361c7916b4c1a577c",
         "type": "github"
       },
       "original": {
@@ -707,11 +707,11 @@
         "timeless-fonts-src": "timeless-fonts-src"
       },
       "locked": {
-        "lastModified": 1797910481,
-        "narHash": "sha256-UGaiKs3jdYzsnwQo9l4J7rg54jCrKgtkAhchLNmranE=",
+        "lastModified": 1797995983,
+        "narHash": "sha256-j7/ePQWSakiT/L6zwvTAzczN8toJ7TOMAK1AuLuD75U=",
         "ref": "refs/heads/master",
-        "rev": "22a5fd4bd67886b3d8a72416f6f008c813dfd96f",
-        "revCount": 7683,
+        "rev": "c05667022d780dc940efe73119cda9dc1e15a1d3",
+        "revCount": 7713,
         "type": "git",
         "url": "https://tangled.org/tangled.org/core"
       },
@@ -800,11 +800,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797322731,
-        "narHash": "sha256-ood/za0rF7QHSJKsFZFWSy4FnnWhBX6uigOl8PgBigs=",
+        "lastModified": 1797927194,
+        "narHash": "sha256-MPQFoJ2/kPLEe5isovYkl/D/pMrk7b/MMB5SxXWQoYA=",
         "owner": "auguwu",
         "repo": "vscode-insiders-nix",
-        "rev": "a1e6241897f184a3c256413cadbbffff1552f836",
+        "rev": "b2c8e185a9d6cd1cc8399cd6ae27f467874499bb",
         "type": "github"
       },
       "original": {
