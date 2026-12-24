@@ -3,10 +3,10 @@
   homebrew = {
     enable = true;
 
-    # Update Homebrew and upgrade all packages on activation
+    # keep system activation independent from Homebrew updates
     onActivation = {
-      autoUpdate = true;
-      upgrade = true;
+      autoUpdate = false;
+      upgrade = false;
       cleanup = "uninstall";
       extraFlags = [
         "--zap"
@@ -32,8 +32,6 @@
       "figma"
       "helium-browser"
       "iina"
-      "microsoft-edge"
-      "microsoft-teams"
       "mos"
       "music-presence"
       "prismlauncher"
