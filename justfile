@@ -22,11 +22,11 @@ build:
 
 [macos]
 switch:
-  nh darwin switch .
+  nh darwin switch --show-activation-logs .
 
 [linux]
 switch:
-  nh os switch .
+  nh os switch --show-activation-logs .
 
 check:
   nix flake check
