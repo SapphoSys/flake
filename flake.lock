@@ -381,11 +381,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798080790,
-        "narHash": "sha256-nOjPL0NfO836BxpDrlDf9V6fc4E1xY+V0VRdloi/gY8=",
+        "lastModified": 1798120042,
+        "narHash": "sha256-OF24AGNBAzo46raRPbYagAlIXutoG8zq9kwn0zvukt0=",
         "owner": "nix-darwin",
         "repo": "nix-darwin",
-        "rev": "03328712e1367c47ebbc7658960ccce8d7b12457",
+        "rev": "01dde221faa09bec1d8a34520c7dfba645eacb13",
         "type": "github"
       },
       "original": {
@@ -403,11 +403,11 @@
         "systems": "systems"
       },
       "locked": {
-        "lastModified": 1798004520,
-        "narHash": "sha256-JNxKcFT2REGKuuyZoIXrXFUugr9psZPJNHWZvH1me8M=",
+        "lastModified": 1798091108,
+        "narHash": "sha256-jZCmbUN0koyCTgTX5vmhxy9l/EXxGmfPH2LaigdxvnI=",
         "owner": "Infinidoge",
         "repo": "nix-minecraft",
-        "rev": "5173b86d04dcc9981a23f59cad1d3711cbb0478e",
+        "rev": "156dcd0d96acf10792bf6cc0074e93ee6fc5f7b9",
         "type": "github"
       },
       "original": {
@@ -707,11 +707,11 @@
         "timeless-fonts-src": "timeless-fonts-src"
       },
       "locked": {
-        "lastModified": 1798077537,
-        "narHash": "sha256-xvsSZrxm8vDixnF10zksamrrz3f013vvQ+6HhEOYb60=",
+        "lastModified": 1798099393,
+        "narHash": "sha256-+Y4EsoM6QDppTKU584IHGCMJHHqUyQFrtPlEw832dgo=",
         "ref": "refs/heads/master",
-        "rev": "85469490e1e20fcee211372a3286d925fcd62b4e",
-        "revCount": 7721,
+        "rev": "b7fbcb9daa5687821ecafb14e40e7dc1dbcd0630",
+        "revCount": 7726,
         "type": "git",
         "url": "https://tangled.org/tangled.org/core"
       },
@@ -800,11 +800,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798013534,
-        "narHash": "sha256-2xyHW+fNiujxHxw8vfS2uNysw/Eo5uxY2gB/XmnKtak=",
+        "lastModified": 1798100049,
+        "narHash": "sha256-MPQFoJ2/kPLEe5isovYkl/D/pMrk7b/MMB5SxXWQoYA=",
         "owner": "auguwu",
         "repo": "vscode-insiders-nix",
-        "rev": "9d89a073b1a2c6bf8bbba8406b934d899b5eb92e",
+        "rev": "1dadd9baf194203dd084baa7cf019cc014e494d1",
         "type": "github"
       },
       "original": {
